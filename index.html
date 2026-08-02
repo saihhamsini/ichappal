@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chappal Advertisement</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    overflow:hidden;
+    height:100vh;
+    background:linear-gradient(135deg,#FFE5B4,#FFD166);
+}
+
+.container{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    height:100vh;
+    padding:50px;
+}
+
+.text{
+    color:#222;
+    animation:slideIn 1.2s ease;
+}
+
+.text h1{
+    font-size:70px;
+    margin-bottom:20px;
+}
+
+.text p{
+    font-size:24px;
+    margin-bottom:30px;
+}
+
+button{
+    padding:15px 40px;
+    font-size:20px;
+    border:none;
+    border-radius:50px;
+    background:#111;
+    color:white;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.08);
+}
+
+.product img{
+    width:500px;
+    animation:float 3s ease-in-out infinite;
+    filter:drop-shadow(0 20px 20px rgba(0,0,0,.3));
+}
+
+@keyframes float{
+    0%,100%{
+        transform:translateY(0px) rotate(-8deg);
+    }
+    50%{
+        transform:translateY(-25px) rotate(8deg);
+    }
+}
+
+@keyframes slideIn{
+    from{
+        transform:translateX(-100px);
+        opacity:0;
+    }
+    to{
+        transform:translateX(0);
+        opacity:1;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="text">
+<h1>Walk in Comfort</h1>
+<p> inescapable aim • the ultimate mom's yellow chappal • super fast 
+    world firts flying chappal
+    *strap and sole sold seprately sold
+</p>
+<button onclick="window.location.href='shopp.html'">
+    Shop Now
+</button>
+</div>
+
+<div class="product">
+<img src="c:\Users\SaiHamsini\Downloads\3ceed07c6c95847e359a9bacf9f6b972.jpg" alt="Chappal">
+</div>
+
+</div>
+
+<script>
+
+</script>
+
+</body>
+</html>
